@@ -1,0 +1,5 @@
+1. Phân tích nguyên tắc thiết kế bị vi phạm
+Việc chèn mã nguồn tính thời gian thủ công vi phạm các nguyên tắc thiết kế cốt lõi sau:
+Single Responsibility Principle (SRP): Một phương thức gánh vác quá nhiều nhiệm vụ. Nó vừa xử lý nghiệp vụ vừa phải đo thời gian.
+Don't Repeat Yourself (DRY): Gây lặp lại mã nguồn. Đoạn code đo thời gian phải chép lại ở mọi hàm.
+SoC (Separation of Concerns): Không tách biệt các mối quan tâm. Mã nghiệp vụ bị trộn lẫn với mã hạ tầng.
